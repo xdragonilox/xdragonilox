@@ -9,7 +9,10 @@
 
 ## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
 
-I am an undergraduate Computer science and Engineering student at IIIT-Hyderabad. C, C++, Python, Javascript, HTML, and Shell are the programming languages I am good at. I love to learn and build something new, productive, innovative and creative.
+Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, titulado y colegiado, con más de 4 años de experiencia en el sector de tecnologías de la información (TI), desempeñándome en áreas de desarrollo web , soporte técnico, infraestructura tecnológica, soporte de aplicaciones, operaciones TI y seguridad informática.
+
+A lo largo de mi trayectoria profesional he tenido la oportunidad de trabajar en empresas e instituciones como Global Hitss, Canvia, Ipeman, Ministerio de Desarrollo e Inclusión Social y Zoluxiones, participando en diferentes proyectos y servicios tecnológicos.
+
 * **I am interested in Web designing, Android development, and digital marketing**
 - 🌱 I’m currently learning ...
   - Java
