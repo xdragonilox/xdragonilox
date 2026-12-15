@@ -13,6 +13,8 @@ Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, titulado y colegiado, c
 
 A lo largo de mi trayectoria profesional he tenido la oportunidad de trabajar en empresas e instituciones como Global Hitss, Canvia, Ipeman, Ministerio de Desarrollo e Inclusión Social y Zoluxiones, participando en diferentes proyectos y servicios tecnológicos.
 
+Contáctame en: <a href="mailto:mercadoguerrero.anthonyerick2@gmail.com">mercadoguerrero.anthonyerick2@gmail.com</a> 
+
 * **I am interested in Web designing, Android development, and digital marketing**
 - 🌱 I’m currently learning ...
   - Java
