@@ -13,7 +13,7 @@ Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, con más de 4 años de 
 
 A lo largo de mi trayectoria profesional he tenido la oportunidad de trabajar en empresas e instituciones como Global Hitss, Canvia, Ipeman, Ministerio de Desarrollo e Inclusión Social y Zoluxiones, participando en diferentes proyectos y servicios tecnológicos.
 
-Contáctame en: <a href="mailto:mercadoguerrero.anthonyerick2@gmail.com">mercadoguerrero.anthonyerick2@gmail.com</a> 
+Contáctame en: <a href="mailto:anthony_eric_1220@hotmail.com">anthony_eric_1220@hotmail.com</a> 
 
 <h2>
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
