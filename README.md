@@ -1,4 +1,4 @@
-# Hi there 👋, Anthony here. 
+# Hola 👋, soy Anthony. 
 ![Visitor](https://visitor-badge.laobi.icu/badge?page_id=Bhargavi-hash.repoName) [![GitHub followers](https://img.shields.io/github/followers/Bhargavi-hash.svg?style=social&label=Follow)](https://github.com/Bhargavi-hash?tab=followers)<br/>
 <p align="center"><img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/header.png"></p>
 <!--
@@ -7,7 +7,7 @@
 <img align="right" width=300px  src="https://github.com/user-attachments/assets/2547331e-3034-43a6-9dd0-d2f3f7078d45" />
 
 
-## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre me***
 
 Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, con más de 4 años de experiencia en el sector de tecnologías de la información (TI), desempeñándome en áreas de desarrollo web , soporte técnico, infraestructura tecnológica, soporte de aplicaciones, operaciones TI y seguridad informática.
 
