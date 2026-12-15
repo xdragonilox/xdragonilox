@@ -7,7 +7,7 @@
 <img align="right" width=300px  src="https://github.com/user-attachments/assets/2547331e-3034-43a6-9dd0-d2f3f7078d45" />
 
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre mi
 
 Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, con más de 4 años de experiencia en el sector de tecnologías de la información (TI), desempeñándome en áreas de desarrollo web , soporte técnico, infraestructura tecnológica, soporte de aplicaciones, operaciones TI y seguridad informática.
 
