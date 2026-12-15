@@ -26,7 +26,7 @@ Contáctame en: <a href="mailto:anthony_eric_1220@hotmail.com">anthony_eric_1220
 📅 2015 – 2021 <br/>
 ✅  Titulado / Colegiado.  
 
-## 🛠️ My Skills
+## 🛠️ Mis Habilidades profesionales
 
 
 
