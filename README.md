@@ -9,11 +9,21 @@
 
 ## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
 
-Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, titulado y colegiado, con más de 4 años de experiencia en el sector de tecnologías de la información (TI), desempeñándome en áreas de desarrollo web , soporte técnico, infraestructura tecnológica, soporte de aplicaciones, operaciones TI y seguridad informática.
+Mi nombre es Anthony Mercado, soy Ingeniero de Sistemas, con más de 4 años de experiencia en el sector de tecnologías de la información (TI), desempeñándome en áreas de desarrollo web , soporte técnico, infraestructura tecnológica, soporte de aplicaciones, operaciones TI y seguridad informática.
 
 A lo largo de mi trayectoria profesional he tenido la oportunidad de trabajar en empresas e instituciones como Global Hitss, Canvia, Ipeman, Ministerio de Desarrollo e Inclusión Social y Zoluxiones, participando en diferentes proyectos y servicios tecnológicos.
 
 Contáctame en: <a href="mailto:mercadoguerrero.anthonyerick2@gmail.com">mercadoguerrero.anthonyerick2@gmail.com</a> 
+
+<h2>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
+  Estudios
+</h2>
+
+**Universidad Cesar Vallejo (UCV)** <br/>
+🎓 Ingeniería de Sistemas<br/>
+📅 2015 – 2021 <br/>
+✅  Titulado / Coelgiado.  
 
 * **I am interested in Web designing, Android development, and digital marketing**
 - 🌱 I’m currently learning ...
