@@ -23,7 +23,7 @@ Contáctame en: <a href="mailto:mercadoguerrero.anthonyerick2@gmail.com">mercado
 **Universidad Cesar Vallejo (UCV)** <br/>
 🎓 Ingeniería de Sistemas<br/>
 📅 2015 – 2021 <br/>
-✅  Titulado / Coelgiado.  
+✅  Titulado / Colegiado.  
 
 * **I am interested in Web designing, Android development, and digital marketing**
 - 🌱 I’m currently learning ...
