@@ -109,7 +109,7 @@ Contáctame en: <a href="mailto:anthony_eric_1220@hotmail.com">anthony_eric_1220
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 
-<h2>👀 My github Stats</h2>
+<h2>👀 Mis estadísticas de GitHub </h2>
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=xdragonilox)](https://github.com/stats-organization/github-stats-extended)
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=xdragonilox)](https://github.com/stats-organization/github-stats-extended)
