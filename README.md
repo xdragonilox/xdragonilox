@@ -25,6 +25,13 @@ Contáctame en: <a href="mailto:anthony_eric_1220@hotmail.com">anthony_eric_1220
 📅 2015 – 2021 <br/>
 ✅  Titulado / Colegiado.  
 
+<h2>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
+  Mi Habilidades Profesionales
+</h2>
+
+
+
 * **I am interested in Web designing, Android development, and digital marketing**
 - 🌱 I’m currently learning ...
   - Java
